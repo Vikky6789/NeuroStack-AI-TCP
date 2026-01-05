@@ -1,0 +1,14 @@
+# Ignore binaries
+neuro_stack
+
+# Ignore Python environment
+venv/
+__pycache__/
+
+# Ignore generated data & logs (Repo should be clean)
+*.csv
+*.txt
+*.log
+
+# Ignore system files
+.DS_Store
